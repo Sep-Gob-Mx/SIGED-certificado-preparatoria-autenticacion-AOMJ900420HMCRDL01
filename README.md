@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AOMJ900420HMCRDL01
+AOMJ900420HMCRDL01
